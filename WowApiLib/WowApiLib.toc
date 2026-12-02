@@ -2,7 +2,7 @@
 ## Title: WoW API Lib
 ## Notes: Browse, search and export the WoW API from inside the game.
 ## Author: Tuubby
-## Version: 0.1.0
+## Version: 0.1.1
 ## SavedVariables: WowApiLibDB
 ## Category: Development Tools
 ## IconTexture: Interface\Icons\INV_Misc_Book_09
